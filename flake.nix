@@ -28,6 +28,7 @@
             ./plugins.nix
             ./autocomplete.nix
             ./languages.nix
+            ./theme.nix
           ] ++ extraModules;
         };
     in
